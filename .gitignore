@@ -1,0 +1,10 @@
+# Maven target folder
+target/
+
+# Eclipse files (if any)
+.settings/
+.project
+.classpath
+
+# VS Code settings
+.vscode/
